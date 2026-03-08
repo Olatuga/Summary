@@ -1,0 +1,71 @@
+.elementresult{
+    background-color: rgb(96, 65, 236);
+    padding-bottom: 50px;
+    color:white ;
+    text-align: center;
+    border-radius: 40px;
+}
+.elementparent{
+    display: grid;
+    grid-template-columns: auto auto ;
+    /* transform: scale(0.8);   */
+}
+.elementgreat{
+    color: white;
+    font: 100px;
+}
+.elementsummary{
+    background-color: whitesmoke;
+    border: 50px;
+    padding: 10px 5px 30px;
+    border-radius: 40px;
+}
+.element76{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(84, 40, 243);
+    border-radius: 50%;
+    margin: 0 auto;
+}
+.elementfont76{
+    font-size: 40px;
+    padding: 10px;
+}
+.elementreaction{
+    color: red;
+    background-color: pink;
+    border-radius: 10px;
+    padding: 10px;
+}
+.elementmemory{
+    color: goldenrod;
+    background-color: rgb(231, 204, 133);
+    border-radius: 10px;
+    padding: 10px;
+}
+.elementverbal{
+    color: green;
+    background-color: rgb(179, 231, 179);
+    border-radius: 10px;
+    padding: 10px;
+}
+.elementvisual{
+    color: blueviolet;
+    background-color: rgb(231, 223, 231);
+    border-radius: 10px;
+    padding: 10px;
+}
+span{
+    color: gray;
+}
+b{
+    color: rgb(26, 24, 24);
+}
+button{
+    border: 20px;
+    border-radius: 10px;
+    padding: 10px 50px;
+    margin: 30px auto;
+    background-color: rgb(44, 44, 83);
+    color: white;  
+}
